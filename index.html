@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade</title>
+    <link rel="stylesheet" href="Grade.css">
+</head>
+<body><center>
+    <div class="section">
+        <h1>Grade Calculation</h1>
+        <label for = "marks">Enter Student Marks:</label>
+        <input type = "numbers" id = "marks" placeholder="Enter marks">
+        <br>
+        <br>
+        <label for="totalMarks">Enter totalMarks</label>
+        <input type="numbers" id="totalMarks" placeholder="Enter Marks">
+        <br>
+        <br>
+        <button onclick="calcGrade()">Calculate</button>
+        <br><br>
+        <h1 id="percentage"></h1>
+        <h2 id="grade"></h2>
+
+    </div>
+    <script src="Grade.js"></script>
+
+</center>
+</body>
+</html>

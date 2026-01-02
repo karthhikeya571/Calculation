@@ -1,0 +1,15 @@
+body {
+    background-color: rgb(135, 206, 235);
+    position: relative;
+    top: 50px;
+    margin: 50px;
+}
+.section {
+    background-color: rgb(15, 197, 85);
+    width: 500px;
+    height: 400px;
+    border: rgb(19, 6, 3) 5px solid;
+    position: relative;
+    top: 0px;
+}
+
